@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResQBridge - Connecting People and NGOs</title>
+
+  <style>
+    body {
+      background-image: url("catdog.jpg");
+      background-size:cover;
+      background-position:center;
+      min-height: 170vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      backface-visibility:0.3;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 2rem;
+    }
+    header .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-top:2px;
+      color: #5b260f;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+    nav a {
+      color: #5b260f;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #6c4b3c;
+    }
+    nav .login-btn {
+      background: red;
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 9999px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    nav .login-btn:hover {
+      background: rgb(215, 109, 109);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+    .container {
+      max-width: 1280px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+    @media (min-width: 1024px) {
+      .container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    
+    .headline {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color:#5b260f;
+      line-height: 1.2;
+      margin-top:20px;
+      margin-bottom: 20px;
+    }
+    @media (min-width: 1024px) {
+      .headline {
+        font-size: 3.75rem;
+      }
+    }
+    .description {
+      font-size: 1.125rem;
+      color: #5b260f;
+      max-width: 32rem;
+      line-height: 1.6;
+      margin:top 30px;
+    }
+    .report-btn {
+      background: red;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 9999px;
+      font-size: 1.125rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    }
+    .report-btn:hover {
+      background: rgb(215, 109, 109);
+      transform: scale(1.05);
+      box-shadow: 0 15px 25px -5px rgba(0,0,0,0.2);
+    }
+
+    
+    .image-box {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+    .image-wrapper {
+      width: 20rem;
+      height: 20rem;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+      transform: rotate(3deg);
+      transition: transform 0.3s ease;
+    }
+    .image-wrapper:hover {
+      transform: rotate(0deg);
+    }
+    .image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+    }
+    .circle.orange {
+      top: -1rem;
+      right: -1rem;
+      width: 2rem;
+      height: 2rem;
+      background: rgba(251, 146, 60, 0.6);
+    }
+    .circle.green {
+      bottom: -1.5rem;
+      left: -1.5rem;
+      width: 3rem;
+      height: 3rem;
+      background: rgba(74, 222, 128, 0.4);
+    }
+    .circle.yellow {
+      top: 50%;
+      right: -2rem;
+      width: 1.5rem;
+      height: 1.5rem;
+      background: rgba(250, 204, 21, 0.5);
+    }
+
+   
+    .floating {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .floating div {
+      position: absolute;
+      border-radius: 50%;
+    }
+    .float-green {
+      top: 5rem;
+      left: 2.5rem;
+      width: 0.75rem;
+      height: 0.75rem;
+      background: rgba(134, 239, 172, 0.3);
+      animation: pulse 2s infinite;
+    }
+    .float-orange {
+      top: 33%;
+      right: 5rem;
+      width: 1rem;
+      height: 1rem;
+      background: rgba(253, 186, 116, 0.4);
+      animation: bounce 2s infinite;
+    }
+    .float-yellow {
+      bottom: 25%;
+      left: 25%;
+      width: 0.5rem;
+      height: 0.5rem;
+      background: rgba(250, 204, 21, 0.5);
+      animation: ping 1.5s infinite;
+    }
+
+    /* Animations */
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.8; }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 1; }
+      75%, 100% { transform: scale(2); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <header>
+      <div class="logo">ResQBridge</div>
+      <nav>
+        <a href="about.html"  target="_blank">About</a>
+        <a href="contact.html"  target="_blank">Contact</a>
+        <button class="login-btn">Log-out</button>
+      </nav>
+    </header>
+
+    
+    <main>
+      <div class="container">
+        
+        <div class="left">
+          <h1 class="headline">Connecting People and NGOs for a Kinder World</h1>
+          <p class="description">
+            We bring together compassionate individuals and organizations working to protect and continue in need. By acting as a bridge we make it easier to rescue those in need. Together, we can ensure hope, spread kindness, and build a future where every life matters.
+          </p>
+        
+<a href="https://forms.gle/b5AZsvT8u1CjRhz86" target="_blank" class="report-btn" style="text-decoration: none; display: inline-block;">Report an Incident</a>
+        </div>
+
+  
+        <div class="image-box">
+          <div class="image-wrapper">
+            <img src="./dogcat.png" alt="Happy rescue animals" />
+          </div>
+          <div class="circle orange"></div>
+          <div class="circle green"></div>
+          <div class="circle yellow"></div>
+        </div>
+      </div>
+    </main>
+
+    
+    <div class="floating">
+      <div class="float-green"></div>
+      <div class="float-orange"></div>
+      <div class="float-yellow"></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ABOUT US</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      background-image: url("./sidethings/images/catdog.jpg");
+      background-size: cover;
+      background-position: center;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      color: #fff;
+    }
+
+    .about {
+      background: rgba(255, 255, 255, 0.8); /* translucent white box */
+      margin: 100px auto;
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 900px;
+      box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .head {
+      color: #5b260f;
+      font-family: poppins, sans-serif;
+      font-size: 40px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .content {
+      color: #333;
+      font-size: 18px;
+      line-height: 1.7;
+      text-align: justify;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+        'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+
+    /* Button positioned top-right */
+    .back-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background-color: #5b260f;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: normal;  /* 👈 ensures normal weight */
+      transition: all 0.3s ease;
+      text-decoration: none;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .back-btn:hover {
+      background-color: #814029;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Button fixed at top right -->
+  <a href="/protected/homepage" class="back-btn">Go Back to Homepage</a>
+
+  <div class="about">
+    <!-- Heading stays centered -->
+    <h3 class="head">ABOUT US</h3>
+
+    <p class="content">
+      At ResQBridge, we believe that every life matters—especially those who
+      cannot speak for themselves. Our platform acts as a vital bridge between
+      compassionate individuals and dedicated NGOs working tirelessly to rescue
+      and care for injured animals.
+      <br /><br />
+      We understand that when an animal is hurt, every second counts. That's why
+      ResQBridge simplifies the process of seeking help. Through our website,
+      anyone can instantly connect with verified NGOs via a quick and easy
+      Google Form. With just a few clicks, you can alert the nearest rescue
+      teams so that animals receive timely medical care and shelter.
+      <br /><br />
+      Our mission is to create a seamless connection between people who want to
+      help and organizations that can provide that help. By reducing delays and
+      making communication direct, ResQBridge ensures that support reaches
+      animals when they need it the most.
+      <br /><br />
+      We are not just a website—we are a community of animal lovers, volunteers,
+      and NGOs united by one goal: to save lives and spread kindness. Together,
+      we can create a safer, more compassionate world for animals.
+      <br /><br />
+      Join us in bridging the gap. Together, let’s give every injured animal a
+      chance at life.
+    </p>
+  </div>
+</body>
+</html>

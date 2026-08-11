@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ResQBridge</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-image: url("../images/catdog.jpg");
+            background-size: cover;
+            background-position: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+      
+        .com {
+            color: #5b260f;
+            font-size: 30px;
+            margin-bottom: 40px;
+        }
+
+        .ngo-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .ngo-card {
+            background-color: rgba(255, 228, 196, 0.9);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .ngo-card h3 {
+            color: #5b260f;
+            margin-top: 0;
+        }
+
+        .ngo-card p {
+            color: #5b260f;
+            margin-bottom: 10px;
+        }
+
+        .ngo-card a {
+            color: #cd896d;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .ngo-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Back to home button */
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #5b260f;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: normal;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .back-btn:hover {
+            background-color: #814029;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Go back to home button -->
+    <a href="/protected/homepage" class="back-btn">Go Back to Home</a>
+
+    <p class="com">Submit Your Feedback: <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFxbvqEIwVUmMfsmQRXMN0qUccj5VAvlgsMGM_cR82Hy2KHw/viewform?usp=dialog">feedback</a></p>
+    
+    <div class="ngo-container">
+        <div class="ngo-card">
+           <h3>Animal Welfare Centre</h3>
+            <p>Location: 7Q4H+QHF Infront of Fish Market, near Satyasai enclave, Sri Satyasai Enclave, Kolathia, Khandagiri, Bhubaneswar, Odisha 751030</p>
+            <p>Phone: 097771 65811</p>
+        </div>
+
+        <div class="ngo-card">
+            <h3>People For Animals</h3>
+            <p>Location: 18/687,Ranasinghpur, near AIIMS, Sijua, Bhubaneswar, Odisha 751019</p>
+            <p>Phone: 07942687928</p>
+        </div>
+
+        <div class="ngo-card">
+            <h3>Speak For Animal Trust</h3>
+            <p>Location: Plot no 3148, Khandaita Village, Cuttack, Odisha 753011</p>
+            <p>Phone: 09777270804</p>
+            <a href="https://www.instagram.com/sfabbsr?igsh=MTZ2bHloanZhdDdxbQ==" target="_blank">Visit Instagram</a>
+        </div>
+
+        <div class="ngo-card">
+            <h3>Divine Path Charitable Trust</h3>
+            <p>Location: PLOT NO 64, Back Side Of Hotel Mayfair, Jayadev Vihar, Bhubaneswar, Odisha 751013</p>
+            <p>Phone: 06371807705</p>
+            <a href="https://www.instagram.com/thediviner2020?igsh=cHdqd3ozNzg0Z29r" target="_blank">Visit Instagram</a>
+        </div>
+         
+        <div class="ngo-card">
+            <h3>Rehabitat Foundationt</h3>
+            <p>Location: Baramunda Colony, Bhubaneshwar</p>
+            <p>Phone: 07900092442</p>
+        </div>
+
+    </div>
+</body>
+</html>
